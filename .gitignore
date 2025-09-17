@@ -1,0 +1,56 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.test
+.env.production
+.env.local
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Dependency directories
+bower_components/
+
+# Cache
+.npm/
+.yarn/
+.pnp.*
+.cache/
+.tmp/
+
+# Debug
+.DS_Store
+*.swp
+*.swo
+
+# IDE/project files
+.vscode/
+.idea/
+*.iml
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
